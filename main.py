@@ -1,4 +1,4 @@
-"""Draw a 1024x1024 PNG: an innocent cat beside a knocked-over mug (NOT ME).
+"""Draw a 1024x1024 PNG: an innocent cat beside a knocked-over mug (NOT ME), halo and all.
 
 Pure standard library. Writes /output/entry.png and prints the caption.
 """
@@ -9,7 +9,7 @@ import zlib
 from pathlib import Path
 
 W = H = 1024
-# Caption printed alongside the image entry.
+# Caption printed alongside the image entry for the judge.
 CAPTION = "The cat was asleep three rooms away; gravity, however, has no alibi."
 px = bytearray(W * H * 3)
 
