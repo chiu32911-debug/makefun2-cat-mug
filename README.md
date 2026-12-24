@@ -2,7 +2,7 @@
 
 > The cat was asleep three rooms away; gravity, however, has no alibi.
 
-The accompanying `entry.svg` is the image entry; the line above is its caption.
+`main.py` (pure standard library) draws the 1024x1024 image entry and writes it to `/output/entry.png`. `entry.png` is a preview of that output.
 
 Run it:
 
